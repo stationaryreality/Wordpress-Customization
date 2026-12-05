@@ -1,3 +1,1 @@
 # Wordpress-Customization
-
-test2
