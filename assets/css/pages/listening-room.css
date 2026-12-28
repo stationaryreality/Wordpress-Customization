@@ -372,3 +372,16 @@ body.lr-body { margin: 0; padding: 0; background: #05090F; overflow: hidden; -we
   .lr-playbtn { width:48px; height:48px; }
   .lr-seg button { padding:6px 11px; }
 }
+
+.lr-tracks .lr-scroll {
+  overflow: visible;
+  overscroll-behavior: auto;
+  max-height: none;
+}
+
+@media (min-width: 900px) and (max-width: 1199px) {
+  .lr-groups .lr-scroll,
+  .lr-tracks .lr-scroll {
+    overscroll-behavior: auto;
+  }
+}
